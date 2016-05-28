@@ -1,9 +1,9 @@
 ## Introduction
-V-Analysis is a Windows Store App that allows you to do analysis on a video. It is currently in ALPHA (E-mail vanalysisorg@gmail.com for access)
+Vanalysis is a Windows 10 Store App that allows you to do analysis on a video. It is currently in **ALPHA** (E-mail vanalysisorg@gmail.com for access)
 
 ## Example Use Cases
 _General_
-- Screenshoting/clipping video sections for showing interesting parts (ie: bugs)
+- Screenshotting/clipping video sections for showing interesting parts (ie: bugs)
 
 _Sports/Video Games_
 - Watching videos to analyze play

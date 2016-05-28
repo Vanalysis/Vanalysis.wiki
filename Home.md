@@ -14,7 +14,7 @@ _Sports/Video Games_
 - Speed up/slow down video
 - Record screenshots or clips
 - Draw on screenshots
-- Export to jpgs/mp4s/gifs*
+- Export to jpgs/mp4s/gifs<sup>1</sup>
 - Mouse and keyboard support
 - FREE
 
@@ -23,4 +23,4 @@ _Sports/Video Games_
 <br>(Apologies for the bad audio)
 
 ## Footnotes
-* Must install ffmpeg. See [Setup Instructions: Export JPGs, MP4s, GIFs](https://github.com/Vanalysis/Vanalysis/wiki/Setup-Instructions:-Export-JPGs,-MP4s,-GIFs)
+<sup>1</sup> Must install ffmpeg. See [Setup Instructions: Export JPGs, MP4s, GIFs](https://github.com/Vanalysis/Vanalysis/wiki/Setup-Instructions:-Export-JPGs,-MP4s,-GIFs)

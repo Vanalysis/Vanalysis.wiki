@@ -20,7 +20,7 @@ _Sports/Video Games_
 
 ## Quick Demo Video 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=QVoY31Pkbzc" target="_blank"><img src="http://img.youtube.com/vi/QVoY31Pkbzc/0.jpg" alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
-(Apologies for the bad audio)<br>
+<br>(Apologies for the bad audio)
 
 ## Footnotes
 * Must install ffmpeg. See [Setup Instructions: Export JPGs, MP4s, GIFs](https://github.com/Vanalysis/Vanalysis/wiki/Setup-Instructions:-Export-JPGs,-MP4s,-GIFs)

@@ -1,12 +1,26 @@
+## Introduction
 V-Analysis is a Windows Store App that allows you to do analysis on a video. It is currently in ALPHA (E-mail vanalysisorg@gmail.com for access)
 
-**Features**
+## Example Use Cases
+_General_
+- Screenshoting/clipping video sections for showing interesting parts (ie: bugs)
+
+_Sports/Video Games_
+- Watching videos to analyze play
+- Loop video to look at technique/sequence
+- Record and re-watch crucial points to analyze
+
+## Features
 - Speed up/slow down video
 - Record screenshots or clips
 - Draw on screenshots
-- Export to jpgs/mp4s/gifs
+- Export to jpgs/mp4s/gifs*
 - Mouse and keyboard support
 - FREE
 
-**Quick Demo** (apologies for the bad audio)<br>
+## Quick Demo Video 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=QVoY31Pkbzc" target="_blank"><img src="http://img.youtube.com/vi/QVoY31Pkbzc/0.jpg" alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
+(Apologies for the bad audio)<br>
+
+## Footnotes
+* Must install ffmpeg. See [Setup Instructions: Export JPGs, MP4s, GIFs](https://github.com/Vanalysis/Vanalysis/wiki/Setup-Instructions:-Export-JPGs,-MP4s,-GIFs)

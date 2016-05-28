@@ -1,4 +1,4 @@
-TESTERS FEEDBACK GOES HERE
+**TESTERS FEEDBACK GOES HERE**
 
 _Known Bugs_
 * Clipping of the annotation on the outputted screenshot

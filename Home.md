@@ -15,11 +15,11 @@ _Sports/Video Games_
 - Record screenshots or clips
 - Draw on screenshots
 - Export to jpgs/mp4s/gifs<sup>1</sup>
-- Mouse and keyboard support
+- [Mouse and keyboard support](https://github.com/Vanalysis/Vanalysis/wiki/Mouse--and-Keyboard-Shortcuts)
 - FREE
 
 ## Quick Demo Video 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=QVoY31Pkbzc" target="_blank"><img src="http://img.youtube.com/vi/QVoY31Pkbzc/0.jpg" alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=QVoY31Pkbzc" target="_blank"><img src="http://img.youtube.com/vi/QVoY31Pkbzc/0.jpg" width="480" height="360" border="10" /></a>
 <br>(Apologies for the bad audio)
 
 ## Footnotes

@@ -1,5 +1,5 @@
 ### Mouse Shortcuts ###
-Use the scroll wheel to go backwards and forwards through the video.
+Use the scroll wheel to go backwards and forwards frame-by-frame through the video.
 
 ### Keyboard Shortcuts ###
 | _Action_                 | _Key_                  |
